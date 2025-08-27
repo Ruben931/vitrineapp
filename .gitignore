@@ -1,0 +1,3 @@
+# Ignore portable Git artifacts
+mingit/
+mingit.zip 
